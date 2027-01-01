@@ -31,3 +31,19 @@
   * [Adrien's Signs](./Mathematics/Brainteasers_part_1/Adrien's_Signs.md)
   * [Modular Binomials](./Mathematics/Brainteasers_part_1/Modular_Binomials.md)
 ## RSA
+## Diffie-Hellman
+## Elliptic Curves
+## Hash Functions
+## Crypto on the Web
+## Lattices
+- Starter
+  * Vectors
+  * Size and Basis
+  * Gram Schmidt
+  * What's a Lattice?
+  * Gaussian Reduction
+  * LLL Reduction
+- Lattice Attacks
+  * [Find the Lattice]
+- Learning With Errors 1
+  * LWE Background
