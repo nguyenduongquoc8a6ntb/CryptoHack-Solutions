@@ -1,4 +1,4 @@
-# $\textsf{\color{red}L\color{orange}A\color{yellow}T\color{green}T\color{cyan}I\color{blue}C\color{violet}E\color{red}S \color{orange}(\color{yellow}S\color{green}t\color{cyan}a\color{blue}r\color{violet}t\color{red}e\color{orange}r\color{yellow}) \color{green}- \color{cyan}C\color{blue}r\color{violet}y\color{red}p\color{orange}t\color{yellow}o\color{green}H\color{cyan}a\color{blue}c\color{violet}k}$
+# $\textsf{\color{crimson}L\color{darkorange}A\color{goldenrod}T\color{green}T\color{teal}I\color{royalblue}C\color{darkorchid}E\color{crimson}S \color{darkorange}(\color{goldenrod}S\color{green}t\color{teal}a\color{royalblue}r\color{darkorchid}t\color{crimson}e\color{darkorange}r\color{goldenrod}) \color{green}- \color{teal}C\color{royalblue}r\color{darkorchid}y\color{crimson}p\color{darkorange}t\color{goldenrod}o\color{green}H\color{teal}a\color{royalblue}c\color{darkorchid}k}$
 
 ## Vectors
 ### 1. Description
