@@ -10,6 +10,6 @@
   > - Cộng 2 vector: $\vec{a} + \vec{b} = (x_a + x_b, y_a + y_b)$
   > - Nhân vô hướng 2 vector: $\vec{a} . \vec{b} = x_a . x_b + y_a . y_b$
 - Bài cho ta ba vector $\vec{v} = (2,6,3)$, $\vec{w} = (1,0,0)$ và $\vec{u} = (7,7,2)$. Khi đó ta dễ dàng tính được:
-  - $3.(2.\vec{v} - \vec{w}).2.\vec{u} = 702$
+  - $3 . (2 . \vec{v} - \vec{w}) . 2 . \vec{u} = 702$
 - Vậy $flag$ là **702**.
   
