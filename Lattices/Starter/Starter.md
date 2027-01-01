@@ -1,6 +1,6 @@
 # LATTICES (Starter) - CryptoHack
-## Vectors
 
+## Vectors
 ### 1. Description
 <img width="967" height="64" alt="image" src="https://github.com/user-attachments/assets/b77a0bf0-31ce-4f65-9ac0-fd53b7ea6cb8" />
 
@@ -13,3 +13,8 @@
   - $3 . (2 . \vec{v} - \vec{w}) . 2 . \vec{u} = 702$
 - Vậy $flag$ là **702**.
   
+## Size and Basis
+### 1. Description
+<img width="817" height="52" alt="image" src="https://github.com/user-attachments/assets/6cbe8b48-5fea-4ea1-9bc5-d0953d26b072" />
+### 2. Mathematical Background & Solution
+- Công thức tính kích thước của 1 vector $\vec{v} = (a,b,c,d,e,...) = \sqrt{a^2 + b^2 + c^2 + d^2 + e^2 + ...})$
