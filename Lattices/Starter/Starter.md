@@ -28,4 +28,6 @@
 
 ### 2. Mathematical Background & Solution
 - Thuật toán **Gram-Schmidt** là một thuật toán biến một bộ vector xiên thành một bộ các vector vuông góc nhau. Cách làm tổng quát là giữ vector đầu xong 
-
+$$
+b_2 = {\color{red}2.3}\, b_1 + {\color{blue}b_2^*}
+$$
