@@ -15,7 +15,15 @@
   
 ## Size and Basis
 ### 1. Description
-<img width="817" height="52" alt="image" src="https://github.com/user-attachments/assets/6cbe8b48-5fea-4ea1-9bc5-d0953d26b072" />
+<table>
+<tr>
+<td>
+
+That's a lot of stuff, but we'll be needing it. Time for the flag. Given the vector ${\color{orange}v = (4, 6, 2, 5)}$, calculate its size.
+
+</td>
+</tr>
+</table>
 
 ### 2. Mathematical Background & Solution
 - Công thức tính kích thước của 1 vector $\vec{v} = (a,b,c,d,e,...) \iff \left| \vec{v} \right| = \sqrt{a^2 + b^2 + c^2 + d^2 + e^2 + ...})$
