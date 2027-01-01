@@ -2,7 +2,15 @@
 
 ## Vectors
 ### 1. Description
-<img width="967" height="64" alt="image" src="https://github.com/user-attachments/assets/b77a0bf0-31ce-4f65-9ac0-fd53b7ea6cb8" />
+<table>
+<tr>
+<td>
+
+Time for the flag! Given a three dimensional vector space defined over the reals, where ${\color{orange}v = (2, 6, 3)}$, ${\color{orange}w = (1, 0, 0)}$ and ${\color{orange}u = (7, 7, 2)}$, calculate ${\color{orange}3 \cdot (2 \cdot v - w) \cdot 2 \cdot u}$.
+
+</td>
+</tr>
+</table>
 
 ### 2. Mathematical Background & Solution
 - Ta có $\vec{a} = (x_a,y_a)$ và $\vec{b} = (x_b,y_b)$ khi đó ta có phép **cộng** và **nhân vô hướng** như sau:
@@ -32,7 +40,6 @@ That's a lot of stuff, but we'll be needing it. Time for the flag. Given the vec
 
 ## Gram Schmidt
 ### 1. Description
-
 <table>
 <tr>
 <td>
