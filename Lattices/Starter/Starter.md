@@ -31,12 +31,12 @@
 
 To test your code, let's grab the flag. Given the following basis vectors:
 
-$$
+```math
 {\color{orange}v_1 = (4, 1, 3, -1)}, \quad
 {\color{green}v_2 = (2, 1, -3, 4)}, \quad
 {\color{cyan}v_3 = (1, 0, -2, 7)}, \quad
 {\color{violet}v_4 = (6, 2, 9, -5)}
-$$
+```
 
 use the **Gram-Schmidt** algorithm to calculate an orthogonal basis. The flag is the float value of the **second component** of ${\color{red}u_4}$ to **5 significant figures**.
 
