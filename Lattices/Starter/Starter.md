@@ -27,7 +27,8 @@
 <img width="1007" height="204" alt="image" src="https://github.com/user-attachments/assets/e782a71f-cfb4-4047-8037-79acf5071f71" />
 
 ### 2. Mathematical Background & Solution
-- Thuật toán **Gram-Schmidt** là một thuật toán biến một bộ vector xiên thành một bộ các vector vuông góc nhau. Cách làm tổng quát là giữ vector đầu xong 
+- Thuật toán **Gram-Schmidt** là một thuật toán biến một bộ vector xiên thành một bộ các vector vuông góc nhau. Cách làm tổng quát là giữ vector đầu xong
+
 $$
 b_2 = {\color{red}2.3}\, b_1 + {\color{blue}b_2^*}
 $$
