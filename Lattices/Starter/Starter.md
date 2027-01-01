@@ -21,3 +21,11 @@
 - Công thức tính kích thước của 1 vector $\vec{v} = (a,b,c,d,e,...) \iff \left| \vec{v} \right| = \sqrt{a^2 + b^2 + c^2 + d^2 + e^2 + ...})$
 - Áp dụng vô bài này ta dễ dàng tính được: $\vec{v} = (4,6,2,5) \iff \left| \vec{v} \right| = \sqrt{4^2 + 6^2 + 2^2 + 5^2} = 9$.
 - Vậy $flag$ là **9**.
+
+## Gram Schmidt
+### 1. Description
+<img width="1007" height="204" alt="image" src="https://github.com/user-attachments/assets/e782a71f-cfb4-4047-8037-79acf5071f71" />
+
+### 2. Mathematical Background & Solution
+- Thuật toán **Gram-Schmidt** là một thuật toán biến một bộ vector xiên thành một bộ các vector vuông góc nhau. Cách làm tổng quát là giữ vector đầu xong 
+
