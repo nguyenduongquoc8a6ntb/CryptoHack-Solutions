@@ -6,7 +6,7 @@
 <tr>
 <td>
 
-Time for the flag! Given a three dimensional vector space defined over the reals, where ${\color{orange}v = (2, 6, 3)}$, ${\color{orange}w = (1, 0, 0)}$ and ${\color{orange}u = (7, 7, 2)}$, calculate ${\color{orange}3 \cdot (2 \cdot v - w) \cdot 2 \cdot u}$.
+Time for the flag! Given a three dimensional vector space defined over the reals, where ${\color{darkorange}v = (2, 6, 3)}$, ${\color{green}w = (1, 0, 0)}$ and ${\color{teal}u = (7, 7, 2)}$, calculate ${\color{crimson}3 \cdot (2 \cdot v - w) \cdot 2 \cdot u}$.
 
 </td>
 </tr>
@@ -27,7 +27,7 @@ Time for the flag! Given a three dimensional vector space defined over the reals
 <tr>
 <td>
 
-That's a lot of stuff, but we'll be needing it. Time for the flag. Given the vector ${\color{orange}v = (4, 6, 2, 5)}$, calculate its size.
+That's a lot of stuff, but we'll be needing it. Time for the flag. Given the vector ${\color{darkorange}v = (4, 6, 2, 5)}$, calculate its size.
 
 </td>
 </tr>
