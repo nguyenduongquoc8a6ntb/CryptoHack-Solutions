@@ -74,5 +74,6 @@ p = gcd(gcd(315217,-28489),-125903)
 x = (665 * pow(588,-1,p)) % p
 
 # In flag
-print(f"crypto{{{p},{x}}}")   
+print(f"crypto{{{p},{x}}}") 
+```
 
